@@ -116,7 +116,7 @@ task runBlueJ(type: JavaExec) {
     group = 'application'
     classpath sourceSets.main.runtimeClasspath
     main = "bluej.Boot"
-    args "-bluej.debug=true"
+    args "-bluej.debug=true", "-greenfoot=false"
     //systemProperties(Map.of("javafx.sg.warn", "true"));
 }
 

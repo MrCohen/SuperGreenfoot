@@ -62,7 +62,7 @@ public class Boot
     public static final String BLUEJ_VERSION = "5.4.1";
     public static final String GREENFOOT_VERSION = "3.9.0";
     /** SuperGreenfoot release version; stamped from version.properties by the build. */
-    public static final String SUPER_VERSION = "0.2.3";
+    public static final String SUPER_VERSION = "0.2.4";
     public static final String GREENFOOT_API_VERSION = "3.1.0";
 
     public static final String BLUEJ_VERSION_TITLE = "BlueJ " + BLUEJ_VERSION;
@@ -268,8 +268,12 @@ public class Boot
     public static void subMain()
     {
         Properties commandLineProps = processCommandLineProperties(cmdLineArgs);
-        isGreenfoot = commandLineProps.getProperty("greenfoot", "false").equals("true");
-        
+        // SuperGreenfoot: Greenfoot mode unless -greenfoot=false is given. The
+        // installers' launchers drop their default arguments (-greenfoot=true)
+        // whenever Windows passes a file, e.g. on double-clicking project.greenfoot,
+        // and BlueJ mode cannot run in a SuperGreenfoot install.
+        isGreenfoot = !commandLineProps.getProperty("greenfoot", "true").equals("false");
+
         FXPlatformSupplier<Image> image = new FXPlatformSupplier<Image>()
         {
             @Override

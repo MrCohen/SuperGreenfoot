@@ -6,6 +6,20 @@ notes are in [docs/api](docs/api), and [docs/provenance.md](docs/provenance.md)
 records every upstream file this fork changes, with what changed and in which
 release, as the notice of modification the GPL asks for.
 
+## 0.2.4 (in progress, not released)
+
+A fix for the Windows installer.
+
+- **Double-clicking a scenario on Windows opened BlueJ, not Super Greenfoot.**
+  The MSI makes Super Greenfoot open `.greenfoot` and `.gfar` files, but
+  when Windows started it with a file, the launcher left out the setting
+  that selects Greenfoot mode, so the program came up as plain BlueJ. BlueJ
+  cannot run code in a Super Greenfoot install, so it showed "could not
+  create the virtual machine" errors and could make the computer
+  unresponsive. Super Greenfoot now starts in Greenfoot mode however it is
+  launched. Starting it from the Start menu or the desktop shortcut was
+  never affected, and neither was the Mac.
+
 ## 0.2.3 (2026-11-24)
 
 Fixes for Quit, for some MP3 files, and a new name for new scenarios'
