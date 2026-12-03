@@ -38,6 +38,9 @@ serious. Before you try it:
 - **If you use 0.2.0 or 0.2.1 on a Mac:** on most Macs no scenario could run
   (an `UnsatisfiedLinkError` about `libharfbuzz` in the terminal window).
   0.2.2 fixes this; please update, and export native Mac apps again.
+- **If you use the Windows installer from 0.2.1:** double-clicking a
+  scenario opened BlueJ instead of Super Greenfoot, which could show repeated
+  error windows and freeze the computer. 0.2.4 fixes this; please update.
 - **From 0.2.3, a new scenario's project file is `__project.greenfoot`**, so
   it sorts to the top of its folder. Greenfoot 3.9.0 only opens
   `project.greenfoot`: to open such a scenario there, rename the file back.
@@ -69,30 +72,27 @@ original Greenfoot and does not replace it.
 
 ### Windows
 
-**[Download Super Greenfoot for Windows](https://github.com/MrCohen/SuperGreenfoot/releases/latest)**:
-there are two downloads, and both include Java.
+**[Download Super Greenfoot for Windows](https://github.com/MrCohen/SuperGreenfoot/releases/tag/v0.2.4)**:
+get `SuperGreenfoot-0.2.4.msi` from that page. It includes Java.
 
-- **The installer** (`SuperGreenfoot-<version>.msi`) is for your own
-  computer. It installs for you alone, so it needs no administrator
-  password, adds Super Greenfoot to the Start menu, and opens `.greenfoot`
-  and `.gfar` files. A newer version installs over it.
-- **The standalone zip** (`SuperGreenfoot-windows-standalone-<version>.zip`)
-  needs no installing. Unzip it anywhere, or onto a USB key, and run
-  `SuperGreenfoot.exe` from there. This suits school computers where you
-  cannot install programs. Your settings are kept beside it, in a
-  `userhome` folder. If the `.exe` is blocked, `Start SuperGreenfoot.cmd`
-  in the `SuperGreenfoot` folder starts it too.
+The installer is for your own computer. It installs for you alone, so it
+needs no administrator password, adds Super Greenfoot to the Start menu, and
+opens `.greenfoot` and `.gfar` files. A newer version installs over it.
 
-Both are unsigned for now, so Windows SmartScreen warns the first time:
-choose **More info**, then **Run anyway**. Some managed school computers
-refuse unsigned programs altogether; only the school's IT can allow them.
+There is no standalone zip (the kind you can run from a USB key) for now: the
+one in 0.2.1 does not start, and a fixed one has not been built yet.
+
+The installer is unsigned for now, so Windows SmartScreen warns the first
+time: choose **More info**, then **Run anyway**. Some managed school
+computers refuse unsigned programs altogether; only the school's IT can allow
+them.
 
 ### Linux and Intel Macs
 
 | Platform | Status |
 |---|---|
 | macOS, Apple Silicon | Installer available |
-| Windows | Installer and standalone zip available |
+| Windows | Installer available; standalone zip planned |
 | macOS, Intel | [Run from source](#run-from-source); installer planned |
 | Linux | [Run from source](#run-from-source); package planned |
 

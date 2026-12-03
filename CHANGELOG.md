@@ -6,9 +6,10 @@ notes are in [docs/api](docs/api), and [docs/provenance.md](docs/provenance.md)
 records every upstream file this fork changes, with what changed and in which
 release, as the notice of modification the GPL asks for.
 
-## 0.2.4 (in progress, not released)
+## 0.2.4 (2026-12-03)
 
-A fix for the Windows installer.
+A fix for the Windows installer. **If you use the Windows installer, please
+update.**
 
 - **Double-clicking a scenario on Windows opened BlueJ, not Super Greenfoot.**
   The MSI makes Super Greenfoot open `.greenfoot` and `.gfar` files, but
@@ -19,6 +20,14 @@ A fix for the Windows installer.
   unresponsive. Super Greenfoot now starts in Greenfoot mode however it is
   launched. Starting it from the Start menu or the desktop shortcut was
   never affected, and neither was the Mac.
+
+### Downloads
+
+This release ships the Windows installer (`.msi`) only. It also brings the
+0.2.3 changes (Quit, MP3 sounds, the `__project.greenfoot` name) to Windows.
+The macOS download stays at 0.2.3, which behaves the same as 0.2.4 on the Mac. The Windows standalone zip is not part of this
+release: the 0.2.1 zip does not start (see 0.2.2), and a fixed one has not been
+built yet.
 
 ## 0.2.3 (2026-11-24)
 
